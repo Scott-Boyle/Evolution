@@ -1,0 +1,32 @@
+   Compiling evolution-core v0.1.0 (C:\Users\sjboy\source\Evolution\evolution-core)
+warning: unused import: `parquet::errors::ParquetError`
+ --> evolution-core\src\io.rs:2:5
+  |
+2 | use parquet::errors::ParquetError;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `evolution-core` (lib) generated 1 warning (run `cargo fix --lib -p evolution-core` to apply 1 suggestion)
+   Compiling evolution-cli v0.1.0 (C:\Users\sjboy\source\Evolution\evolution-cli)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.09s
+     Running unittests src\main.rs (target\debug\deps\evolution_cli-3304789feb6905e7.exe)
+
+running 1 test
+test tests::cli_writes_csv_and_parquet ... FAILED
+
+failures:
+
+---- tests::cli_writes_csv_and_parquet stdout ----
+
+thread 'tests::cli_writes_csv_and_parquet' (27160) panicked at evolution-cli\src\main.rs:51:9:
+assertion failed: temp.path().join("snapshots.parquet").exists()
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    tests::cli_writes_csv_and_parquet
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+error: test failed, to rerun pass `-p evolution-cli --bin evolution-cli`

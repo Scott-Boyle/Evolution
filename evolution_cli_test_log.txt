@@ -1,0 +1,17 @@
+warning: unused import: `parquet::errors::ParquetError`
+ --> evolution-core\src\io.rs:2:5
+  |
+2 | use parquet::errors::ParquetError;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `evolution-core` (lib) generated 1 warning (run `cargo fix --lib -p evolution-core` to apply 1 suggestion)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.13s
+     Running unittests src\main.rs (target\debug\deps\evolution_cli-3304789feb6905e7.exe)
+
+running 1 test
+test tests::cli_writes_csv_and_parquet ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
